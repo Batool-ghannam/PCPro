@@ -166,7 +166,4 @@ Parallelization significantly improves DNA sequence analysis performance.
 ## 🤝 Contributors
 All team members listed above contributed to implementation, testing, and performance analysis.
 
----
 
-## 📜 License
-This project is for academic and research use only.
