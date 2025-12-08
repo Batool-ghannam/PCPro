@@ -91,11 +91,9 @@ Tested with:
 Across threads: **8, 10, 12, 14, 16**
 
 **Guided scheduling achieved the fastest runtimes**  
-(~1.81 – 1.88 seconds)
 
 ### 🔹 MPI Performance (62M, 125M, 187M, Full 250M)
 - Non-blocking MPI consistently outperformed blocking MPI  
-- Fastest full-file runtime: **~2.226 sec**
 
 ### 🧠 Key Findings
 - **Guided OpenMP** = Best for shared-memory parallelism  
