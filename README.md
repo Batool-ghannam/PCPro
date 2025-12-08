@@ -93,7 +93,7 @@ Across threads: **8, 10, 12, 14, 16**
 **Guided scheduling achieved the fastest runtimes**  
 (~1.81 – 1.88 seconds)
 
-### 🔹 MPI Performance (5M, 20M, 80M, Full 250M)
+### 🔹 MPI Performance (62M, 125M, 187M, Full 250M)
 - Non-blocking MPI consistently outperformed blocking MPI  
 - Fastest full-file runtime: **~2.226 sec**
 
@@ -150,25 +150,30 @@ export OMP_SCHEDULE="Guided,50000"
 ```
 gcc mpi_kmer_count_block.c -I"/c/Program Files (x86)/Microsoft SDKs/MPI/Include" -L"/c/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64" -lmsmpi -lws2_32 -o mpi_kmer_count_block.exe
 
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_block.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_block.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_block.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_block.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_block.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_block.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_block.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_block.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_block.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_block.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_block.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_block.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_block.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_block.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_block.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_block.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_block.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_block.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_block.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_block.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_block.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_block.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_block.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_block.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_block.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_block.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_block.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_block.exe chr1.fasta 3 
 
 ```
 
@@ -176,25 +181,30 @@ gcc mpi_kmer_count_block.c -I"/c/Program Files (x86)/Microsoft SDKs/MPI/Include"
 ```
 gcc mpi_kmer_count_nonblock.c -I"/c/Program Files (x86)/Microsoft SDKs/MPI/Include" -L"/c/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64" -lmsmpi -lws2_32 -o mpi_kmer_count_nonblock.exe
 
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_nonblock.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_nonblock.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_nonblock.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_nonblock.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_nonblock.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_nonblock.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_nonblock.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_nonblock.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_nonblock.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_nonblock.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_nonblock.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_nonblock.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_nonblock.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 10 mpi_kmer_count_nonblock.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_nonblock.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_nonblock.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_nonblock.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_nonblock.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_nonblock.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_nonblock.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 12 mpi_kmer_count_nonblock.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_nonblock.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_nonblock.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_nonblock.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_nonblock.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_nonblock.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_nonblock.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 14 mpi_kmer_count_nonblock.exe chr1.fasta 3 
 ----------------------------------------------------------------------------------------------------------
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_nonblock.exe chr1.fasta 3 5000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_nonblock.exe chr1.fasta 3 20000000
-"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_nonblock.exe chr1.fasta 3 80000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_nonblock.exe chr1.fasta 3 62000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_nonblock.exe chr1.fasta 3 125000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_nonblock.exe chr1.fasta 3 187000000
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 16 mpi_kmer_count_nonblock.exe chr1.fasta 3 
 
 ```
 ---
@@ -203,7 +213,7 @@ gcc mpi_kmer_count_nonblock.c -I"/c/Program Files (x86)/Microsoft SDKs/MPI/Inclu
 Add here how you adjusted:
 - Number of threads: 8,10,12,14,16
 - MPI processes: 8,10,12,14,16
-- Chunk size: 5M,20M,80M 
+- Chunk size: 62M,125M,187M 
 - Scheduling type: Static,Dynamic,Guided
 - Dataset selection: Text: Human Genome – Chromosome 1 
 ---
