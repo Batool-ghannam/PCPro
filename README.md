@@ -110,17 +110,49 @@ Add here the commands you used in the terminal:
 
 ### ✔ Serial
 ```
-(Your command here)
+gcc serial_count_simple.c -o serial_count_simple.exe
+./serial_count.exe chr1.fasta 3 
 ```
 
 ### ✔ OpenMP
 ```
-(Your command here)
+gcc -fopenmp -O2 omp_count_final.c -o omp_count_final.exe
+export OMP_SCHEDULE="static"
+export OMP_SCHEDULE="static,1000"
+export OMP_SCHEDULE="static,10000"
+export OMP_SCHEDULE="static,50000"
+./omp_count_final.exe chr1.fasta 3 8
+./omp_count_final.exe chr1.fasta 3 10
+./omp_count_final.exe chr1.fasta 3 12
+./omp_count_final.exe chr1.fasta 3 14
+./omp_count_final.exe chr1.fasta 3 16
+-------------------------------------------
+export OMP_SCHEDULE="Dynamic,1000"
+export OMP_SCHEDULE="Dynamic,10000"
+export OMP_SCHEDULE="Dynamic,50000"
+./omp_count_final.exe chr1.fasta 3 8
+./omp_count_final.exe chr1.fasta 3 10
+./omp_count_final.exe chr1.fasta 3 12
+./omp_count_final.exe chr1.fasta 3 14
+./omp_count_final.exe chr1.fasta 3 16
+-------------------------------------------
+export OMP_SCHEDULE="Guided,1000"
+export OMP_SCHEDULE="Guided,10000"
+export OMP_SCHEDULE="Guided,50000"
+./omp_count_final.exe chr1.fasta 3 8
+./omp_count_final.exe chr1.fasta 3 10
+./omp_count_final.exe chr1.fasta 3 12
+./omp_count_final.exe chr1.fasta 3 14
+./omp_count_final.exe chr1.fasta 3 16
+
 ```
 
 ### ✔ MPI Blocking
 ```
-(Your command here)
+gcc mpi_kmer_count_block.c -I"/c/Program Files (x86)/Microsoft SDKs/MPI/Include" -L"/c/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64" -lmsmpi -lws2_32 -o mpi_kmer_count_block.exe
+
+"/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" -n 8 mpi_kmer_count_block.exe chr1.fasta 3 5000000
+
 ```
 
 ### ✔ MPI Non-Blocking
